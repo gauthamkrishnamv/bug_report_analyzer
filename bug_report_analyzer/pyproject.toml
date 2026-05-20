@@ -1,0 +1,25 @@
+[project]
+name = "bug_report_analyzer"
+version = "0.1.0"
+description = "bug-report-analyzer using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai>=0.114.0",
+    "crewai-tools>=0.38.1"
+]
+
+[project.scripts]
+bug_report_analyzer = "bug_report_analyzer.main:run"
+run_crew = "bug_report_analyzer.main:run"
+train = "bug_report_analyzer.main:train"
+replay = "bug_report_analyzer.main:replay"
+test = "bug_report_analyzer.main:test"
+run_with_trigger = "bug_report_analyzer.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

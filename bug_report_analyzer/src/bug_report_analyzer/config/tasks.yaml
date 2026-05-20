@@ -1,0 +1,51 @@
+classify_bug:
+  description: >
+    Analyze the given bug report and classify:
+
+    - Error category
+    - Root cause
+    - Severity
+    - Affected component
+
+    Bug Report:
+    {bug_report}
+
+    Parsed Trace:
+    {parsed_trace}
+
+  expected_output: >
+    Structured classification of the bug.
+
+
+suggest_fixes:
+  description: >
+    Suggest 2-3 practical fixes for the issue.
+
+    Include:
+    - Code snippets
+    - Explanation
+    - Tradeoffs
+
+    Bug Report:
+    {bug_report}
+
+    Parsed Trace:
+    {parsed_trace}
+
+  expected_output: >
+    Detailed fix recommendations with code examples.
+
+
+prevention_recommendations:
+  description: >
+    Recommend how to prevent this class of issue in future.
+
+    Include:
+    - Testing improvements
+    - Tooling
+    - CI/CD checks
+    - Logging strategies
+    - Architecture improvements
+
+  expected_output: >
+    Long-term prevention recommendations.
